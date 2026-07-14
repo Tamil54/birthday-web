@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Pattu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span class="bubble"></span>
+        <span class="bubble"></span>
+        <span class="bubble"></span>
+        <span class="bubble"></span>
+        <span class="bubble"></span>
+
+        <span class="heart">❤</span>
+        <span class="heart">❤</span>
+        <span class="heart">❤</span>
+        <span class="heart">❤</span>
+        <span class="heart">❤</span>
+    </div>
+
+    <!-- ========================= -->
+    <!-- LOCK SCREEN -->
+    <!-- ========================= -->
+
+    <section id="lockScreen">
+
+        <div class="lock-box">
+
+            <h1>🔒</h1>
+
+            <h2>Birthday Lock</h2>
+
+            <p>
+                Enter Birthday Date
+            </p>
+
+            <input
+                type="date"
+                id="birthdayDate"
+            >
+
+            <button onclick="checkDate()">
+
+                Unlock 🎁
+
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- BIRTHDAY PAGE -->
+    <!-- ========================= -->
+
+    <section id="birthdayPage">
+
+        <div class="card">
+
+            <h3>🎉 HAPPY BIRTHDAY 🎉</h3>
+
+            <h1>Pattu</h1>
+
+            <h2>Turning 2 🎂</h2>
+
+            <img
+                src="images/pattu.jpg"
+                alt="Pattu"
+                class="photo"
+            >
+
+            <p class="wish">
+
+                Happy Birthday to our little Princess 💖
+
+                <br><br>
+
+                May your smile always shine bright like the stars.
+
+                <br><br>
+
+                Wishing you lots of happiness, love, laughter,
+                good health and beautiful memories.
+
+                <br><br>
+
+                We Love You Forever ❤️
+
+            </p>
+
+            <button onclick="celebrate()">
+
+                Celebrate 🎊
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
